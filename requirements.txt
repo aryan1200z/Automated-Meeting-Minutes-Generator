@@ -6,3 +6,4 @@ pydantic
 textblob
 python-docx
 reportlab
+openai-whisper
