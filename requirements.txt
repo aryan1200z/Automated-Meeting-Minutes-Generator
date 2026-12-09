@@ -1,0 +1,5 @@
+streamlit
+streamlit-option-menu
+google-genai
+python-dotenv
+pydantic
