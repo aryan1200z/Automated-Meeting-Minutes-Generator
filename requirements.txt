@@ -7,3 +7,4 @@ textblob
 python-docx
 reportlab
 openai-whisper
+streamlit-mic-recorder
