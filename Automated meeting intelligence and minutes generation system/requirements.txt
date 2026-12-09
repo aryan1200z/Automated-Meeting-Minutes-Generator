@@ -1,0 +1,9 @@
+streamlit
+python-docx
+reportlab
+nltk
+textblob
+openai-whisper
+imageio-ffmpeg
+streamlit-mic-recorder
+streamlit-option-menu
